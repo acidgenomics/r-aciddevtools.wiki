@@ -1,0 +1,15 @@
+Set `script: true` in `.travis.yml`.
+
+Replace `DESCRIPTION` with this:
+
+```
+Package: bb8
+Title: TRAVIS BIOCONDUCTOR CACHE
+Version: 0.0.99
+Description: TRAVIS BIOCONDUCTOR CACHE
+Depends:
+    R (>= 3.4)
+Imports:
+    BiocCheck,
+    BiocInstaller
+```
